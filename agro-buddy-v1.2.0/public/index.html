@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14532d"><meta name="description" content="Agro Buddy farm management">
+  <title>Agro Buddy</title><link rel="icon" href="/assets/app-icon.svg" type="image/svg+xml"><link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><img class="brand-mark-image" src="/assets/app-icon.svg" alt=""><span class="brand-copy"><strong id="brandName">Agro Buddy</strong><small>FARM MANAGER</small></span></div>
+      <div class="farm-pill"><span class="live-dot"></span><span data-i18n="farmLocation">কুষ্টিয়া · মিরপুর</span></div>
+      <nav id="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span>⌂</span><b data-i18n="dashboard">ড্যাশবোর্ড</b></button>
+        <button class="nav-item" data-view="accounts"><span>৳</span><b data-i18n="accounts">আয়-ব্যয়</b></button>
+        <button class="nav-item" data-view="cattle"><span>♧</span><b data-i18n="cattle">গরু</b></button>
+        <button class="nav-item" data-view="sales"><span>◉</span><b data-i18n="sales">দুধ বিক্রি</b></button>
+        <button class="nav-item" data-view="ponds"><span>≈</span><b data-i18n="ponds">পুকুর ও মাছ</b></button>
+        <button class="nav-item" data-view="tasks"><span>✓</span><b data-i18n="tasks">কাজ ও রিমাইন্ডার</b><i id="taskBadge">0</i></button>
+        <button class="nav-item" data-view="reports"><span>▥</span><b data-i18n="reports">রিপোর্ট</b></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="avatar">TM</div><div class="profile"><strong>Toufik Ahmed Momin</strong><small data-i18n="owner">মালিক · অ্যাডমিন</small></div><button class="icon-button" id="settingsButton" title="Settings">⚙</button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button id="menuToggle" class="icon-button mobile-menu" aria-label="Menu">☰</button><div class="page-heading"><span class="eyebrow" data-i18n="greeting">আপনার খামারের সারাংশ</span><h1 id="pageTitle">ড্যাশবোর্ড</h1></div><div class="top-actions"><span class="connection" id="connection"><i></i><span data-i18n="offlineReady">অফলাইন প্রস্তুত</span></span><button class="icon-button" id="themeToggle" title="Toggle theme">☼</button><button class="language-button" id="languageToggle">EN</button><div class="top-avatar">TM</div></div></header>
+      <div class="content" id="content"></div>
+      <footer><span id="footerBusinessName">Agro Buddy</span> <span>·</span> <span data-i18n="version">সংস্করণ 1.2.0</span> <span>·</span> Kushtia, Mirpur</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="entryDialog"><form id="entryForm" method="dialog"><div class="dialog-head"><div><small id="dialogEyebrow">নতুন এন্ট্রি</small><h2 id="dialogTitle">এন্ট্রি যোগ করুন</h2></div><button class="icon-button" id="closeEntry" type="button" aria-label="Close">×</button></div><div class="form-fields" id="formFields"></div><div class="dialog-actions"><button class="button secondary" id="cancelEntry" type="button" data-i18n="cancel">বাতিল</button><button class="button primary" id="saveEntry" type="submit" data-i18n="save">সংরক্ষণ করুন</button></div></form></dialog>
+  <script src="/app.js" defer></script>
+</body></html>

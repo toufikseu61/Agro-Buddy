@@ -1,0 +1,10 @@
+{
+  "name": "agro-buddy",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Offline-first farm management app for Agro Buddy",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=20" }
+}
